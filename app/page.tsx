@@ -579,20 +579,12 @@ export default function TantraProvidencia() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-8 text-zinc-200 text-sm">
-              <div className="space-y-4 bg-zinc-900/80 p-6 rounded-2xl border border-zinc-800">
+              <div className="space-y-4 bg-zinc-900/80 p-6 rounded-2xl border border-zinc-800 flex items-center">
                 <div className="flex items-start gap-3">
                   <span className="text-xl">📍</span>
                   <div>
                     <h4 className="font-semibold text-[#F3EFE0] uppercase tracking-wider text-xs mb-1">Ubicación</h4>
                     <p className="font-light text-zinc-200">Metro Tobalaba / Providencia</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3 pt-3 border-t border-zinc-800">
-                  <span className="text-xl">🚗</span>
-                  <div>
-                    <h4 className="font-semibold text-[#F3EFE0] uppercase tracking-wider text-xs mb-1">Estacionamiento</h4>
-                    <p className="font-light text-zinc-200">$3.000 por hora</p>
                   </div>
                 </div>
               </div>

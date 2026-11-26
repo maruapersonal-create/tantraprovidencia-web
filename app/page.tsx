@@ -92,11 +92,6 @@ const MASAJISTAS: Masajista[] = [
     videoUrl: '/VIDEOS/YEDANI.mp4',
   },
   {
-    id: 'mara',
-    name: 'Mara',
-    videoUrl: '/VIDEOS/MERMARA.mp4',
-  },
-  {
     id: 'tatiana',
     name: 'Tatiana',
     videoUrl: '/VIDEOS/LTATI.mp4',
@@ -125,20 +120,21 @@ const WhatsAppIcon = ({ className = 'w-5 h-5' }: { className?: string }) => (
   </svg>
 );
 
+const ChevronDownIcon = ({ className = 'w-5 h-5' }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}>
+    <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+  </svg>
+);
+
 export default function TantraProvidencia() {
   const currentYear = useMemo(() => new Date().getFullYear(), []);
 
   useEffect(() => {
-    // 1. Bloquear menú contextual (clic derecho)
     const handleContextMenu = (e: MouseEvent) => e.preventDefault();
-    // 2. Bloquear arrastre de elementos
     const handleDragStart = (e: DragEvent) => e.preventDefault();
-    // 3. Bloquear copiado
     const handleCopy = (e: ClipboardEvent) => e.preventDefault();
-    // 4. Bloquear selección de texto
     const handleSelectStart = (e: Event) => e.preventDefault();
 
-    // 5. Bloquear atajos de teclado para guardar, imprimir, inspeccionar y capturas de pantalla (PrintScreen, F12, Ctrl+S, etc.)
     const handleKeyDown = (e: KeyboardEvent) => {
       const key = e.key.toLowerCase();
       if (
@@ -149,31 +145,29 @@ export default function TantraProvidencia() {
       }
       if (e.key === 'F12' || e.key === 'PrintScreen') {
         e.preventDefault();
-        navigator.clipboard?.writeText?.(''); // Limpiar portapapeles si presiona PrintScreen
+        navigator.clipboard?.writeText?.('');
       }
     };
 
-    // 6. Bloquear zoom por rueda del mouse con Ctrl
     const handleWheel = (e: WheelEvent) => {
       if (e.ctrlKey || e.metaKey) {
         e.preventDefault();
       }
     };
 
-    // 7. Bloquear gestos táctiles (zoom por pinch en celulares)
     const handleGesture = (e: Event) => e.preventDefault();
-    
+
     let lastTouchEnd = 0;
     const handleTouchStart = (e: TouchEvent) => {
       if (e.touches.length > 1) {
-        e.preventDefault(); // Bloquear multitáctil / zoom de dos dedos
+        e.preventDefault();
       }
     };
-    
+
     const handleTouchEnd = (e: TouchEvent) => {
       const now = new Date().getTime();
       if (now - lastTouchEnd <= 300) {
-        e.preventDefault(); // Bloquear doble toque para hacer zoom
+        e.preventDefault();
       }
       lastTouchEnd = now;
     };
@@ -240,7 +234,7 @@ export default function TantraProvidencia() {
       </a>
 
       {/* 1. HERO SECTION */}
-      <section className="relative min-h-[92vh] flex items-center justify-center px-4 py-20 overflow-hidden">
+      <section className="relative min-h-[82vh] sm:min-h-[92vh] flex items-center justify-center px-4 pt-14 pb-20 sm:py-20 overflow-hidden">
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#C5A059]/15 rounded-full blur-[150px] pointer-events-none z-10"></div>
         <div className="absolute bottom-10 left-1/2 -translate-x-1/2 w-[400px] h-[250px] bg-[#8C232B]/20 rounded-full blur-[120px] pointer-events-none z-10"></div>
 
@@ -256,7 +250,7 @@ export default function TantraProvidencia() {
           <div className="absolute inset-0 bg-gradient-to-b from-[#070708]/90 via-[#070708]/75 to-[#070708]"></div>
         </div>
 
-        <div className="relative z-20 max-w-5xl mx-auto text-center space-y-8">
+        <div className="relative z-20 max-w-5xl mx-auto text-center space-y-6 sm:space-y-8">
           <div className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full border border-[#C5A059]/60 bg-[#070708]/80 text-[#D4AF37] text-[11px] sm:text-xs font-light tracking-[0.25em] uppercase backdrop-blur-md shadow-xl">
             <span className="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse"></span>
             Providencia • Sector Tobalaba
@@ -290,13 +284,27 @@ export default function TantraProvidencia() {
               <span>Instagram</span>
             </a>
           </div>
+
+          {/* Indicador claro para bajar hacia la carta de servicios y precios */}
+          <div className="pt-4 sm:pt-6">
+            <a
+              href="#servicios"
+              className="inline-flex flex-col items-center gap-1.5 text-[#D4AF37] hover:text-[#F3EFE0] transition-colors group"
+            >
+              <span className="text-[11px] font-semibold tracking-[0.25em] uppercase">
+                Ver planes y precios abajo
+              </span>
+              <span className="w-9 h-9 rounded-full border border-[#C5A059]/60 bg-[#070708]/80 flex items-center justify-center animate-bounce group-hover:border-[#D4AF37]">
+                <ChevronDownIcon className="w-4 h-4 text-[#D4AF37]" />
+              </span>
+            </a>
+          </div>
         </div>
       </section>
 
       {/* 2. SECCIÓN DE TARIFAS */}
-      <section id="servicios" className="py-20 px-4 relative z-20 scroll-mt-6">
+      <section id="servicios" className="pt-10 pb-20 sm:py-20 px-4 relative z-20 scroll-mt-4">
         <div className="max-w-6xl mx-auto space-y-20">
-          
           <div className="text-center space-y-3">
             <span className="text-[#C5A059] text-xs font-semibold tracking-[0.35em] uppercase">
               Carta de Servicios
@@ -497,7 +505,6 @@ export default function TantraProvidencia() {
               (ADICIONALES SE PAGAN APARTE Y SE CONVERSA PERSONALMENTE CON LA MASAJISTA)
             </p>
           </div>
-
         </div>
       </section>
 
@@ -510,7 +517,7 @@ export default function TantraProvidencia() {
             <div className="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C5A059] to-transparent mx-auto mt-3"></div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {MASAJISTAS.map((masajista) => (
               <div
                 key={masajista.id}
@@ -524,7 +531,6 @@ export default function TantraProvidencia() {
                 </div>
 
                 <div className="space-y-2">
-                  {/* Contenedor con capa protectora transparente para evitar interacción directa o arrastre del video */}
                   <div className="relative aspect-[3/4] rounded-2xl overflow-hidden border border-zinc-800 bg-black shadow-inner pointer-events-none select-none">
                     <video
                       src={masajista.videoUrl}
@@ -538,8 +544,10 @@ export default function TantraProvidencia() {
                       onContextMenu={(e) => e.preventDefault()}
                       className="w-full h-full object-cover pointer-events-none select-none"
                     />
-                    {/* Capa invisible de bloqueo de seguridad encima del video */}
-                    <div className="absolute inset-0 z-10 bg-transparent pointer-events-auto" onContextMenu={(e) => e.preventDefault()}></div>
+                    <div
+                      className="absolute inset-0 z-10 bg-transparent pointer-events-auto"
+                      onContextMenu={(e) => e.preventDefault()}
+                    ></div>
                   </div>
                 </div>
 
@@ -594,7 +602,9 @@ export default function TantraProvidencia() {
                   <span className="text-xl">💳</span>
                   <div>
                     <h4 className="font-semibold text-[#F3EFE0] uppercase tracking-wider text-xs mb-1">Reserva de Hora</h4>
-                    <p className="font-light text-zinc-200">Reservas únicamente con abono de <strong className="text-[#D4AF37] font-semibold">$10.000</strong>.</p>
+                    <p className="font-light text-zinc-200">
+                      Reservas únicamente con abono de <strong className="text-[#D4AF37] font-semibold">$10.000</strong>.
+                    </p>
                   </div>
                 </div>
 
@@ -630,7 +640,7 @@ export default function TantraProvidencia() {
       <section className="py-12 px-4 relative z-20 bg-zinc-950 border-t border-zinc-900">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 bg-gradient-to-r from-zinc-900 via-zinc-900/90 to-zinc-950 p-8 rounded-3xl border border-zinc-800">
           <div className="space-y-2 text-center md:text-left">
-            <h3 className="text-2xl font-serif text-[#F3EFE0]">Síguenos in Instagram</h3>
+            <h3 className="text-2xl font-serif text-[#F3EFE0]">Síguenos en Instagram</h3>
             <p className="text-xs sm:text-sm text-zinc-400 font-light">
               Descubre contenido exclusivo y actualizaciones diarias de nuestro staff.
             </p>
@@ -639,7 +649,7 @@ export default function TantraProvidencia() {
             href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] hover:brightness-110 text-white font-medium px-6 py-3.5 rounded-xl shadow-lg transition-all duration-300 hover:scale-105 active:scale-195 text-xs uppercase tracking-widest"
+            className="inline-flex items-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] hover:brightness-110 text-white font-medium px-6 py-3.5 rounded-xl shadow-lg transition-all duration-300 hover:scale-105 active:scale-95 text-xs uppercase tracking-widest"
           >
             <InstagramIcon className="w-4 h-4" />
             <span>Ver @massage_fernanda</span>

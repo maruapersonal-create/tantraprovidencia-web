@@ -11,6 +11,7 @@ interface Masajista {
 
 const BASE_WHATSAPP_URL = 'https://wa.me/56944127664?text=';
 const INSTAGRAM_URL = 'https://www.instagram.com/massage_fernanda';
+const ARSMATE_URL = 'https://arsmate.com/Fershiiss';
 
 // 1. MASAJE EXPRESS (30 MINUTOS)
 const PLANES_EXPRESS = [
@@ -118,6 +119,12 @@ const WhatsAppIcon = ({ className = 'w-5 h-5' }: { className?: string }) => (
 const ChevronDownIcon = ({ className = 'w-5 h-5' }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}>
     <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+  </svg>
+);
+
+const SparkleIcon = ({ className = 'w-5 h-5' }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7L12 2Z" />
   </svg>
 );
 
@@ -512,7 +519,7 @@ export default function TantraProvidencia() {
             <div className="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C5A059] to-transparent mx-auto mt-3"></div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {MASAJISTAS.map((masajista) => (
               <div
                 key={masajista.id}
@@ -557,6 +564,65 @@ export default function TantraProvidencia() {
                 </a>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3.5 CONTENIDO PRIVADO FERNANDA - ARSMATE */}
+      <section id="contenido-privado" className="py-16 px-4 relative z-20 border-t border-zinc-900">
+        <div className="max-w-5xl mx-auto">
+          <div className="relative rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-zinc-900 via-[#120d10] to-zinc-950 border-2 border-[#D4AF37]/80 shadow-[0_0_50px_rgba(212,175,55,0.18)] overflow-hidden">
+            <div className="absolute -top-20 -right-20 w-72 h-72 bg-[#D4AF37]/15 rounded-full blur-3xl pointer-events-none"></div>
+            <div className="absolute -bottom-24 -left-16 w-72 h-72 bg-[#8C232B]/25 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+              <div className="space-y-4 text-center lg:text-left max-w-2xl">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#C5A059]/20 via-[#D4AF37]/25 to-[#9E7D3B]/20 border border-[#D4AF37] text-[#D4AF37] text-[10px] sm:text-xs font-bold tracking-[0.25em] uppercase">
+                  <SparkleIcon className="w-3.5 h-3.5 text-[#D4AF37]" />
+                  <span>Contenido Privado • Arsmate</span>
+                </div>
+
+                <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#F3EFE0] leading-tight">
+                  Acceso Exclusivo a{' '}
+                  <span className="font-normal italic bg-gradient-to-r from-[#D4AF37] via-[#F3EFE0] to-[#C5A059] bg-clip-text text-transparent">
+                    Fernanda
+                  </span>
+                </h2>
+
+                <p className="text-sm sm:text-base text-zinc-200 font-light leading-relaxed">
+                  Disfruta de material íntimo, sesiones especiales y actualizaciones privadas de{' '}
+                  <strong className="text-[#D4AF37] font-semibold">FERNANDA</strong> directamente en su perfil oficial de{' '}
+                  <strong className="text-[#F3EFE0] font-semibold">Arsmate</strong>.
+                </p>
+
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1 text-[11px] uppercase tracking-widest text-zinc-300">
+                  <span className="px-3 py-1 rounded-full bg-zinc-900/90 border border-[#C5A059]/40 text-[#D4AF37]">
+                    ✦ Suscripción Privada
+                  </span>
+                  <span className="px-3 py-1 rounded-full bg-zinc-900/90 border border-[#C5A059]/40 text-[#D4AF37]">
+                    ✦ Material Exclusivo
+                  </span>
+                  <span className="px-3 py-1 rounded-full bg-zinc-900/90 border border-[#C5A059]/40 text-[#D4AF37]">
+                    ✦ Plataforma Arsmate
+                  </span>
+                </div>
+              </div>
+
+              <div className="w-full lg:w-auto flex flex-col items-center gap-3 shrink-0">
+                <a
+                  href={ARSMATE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto min-w-[250px] inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] hover:brightness-110 text-black font-bold px-8 py-4 rounded-2xl shadow-[0_6px_35px_rgba(212,175,55,0.45)] transition-all duration-300 hover:scale-105 active:scale-95 text-xs sm:text-sm uppercase tracking-widest"
+                >
+                  <SparkleIcon className="w-4 h-4 text-black" />
+                  <span>Ir a Arsmate • Fernanda</span>
+                </a>
+                <span className="text-[11px] text-zinc-400 tracking-wide">
+                  @Fershiiss en Arsmate
+                </span>
+              </div>
+            </div>
           </div>
         </div>
       </section>

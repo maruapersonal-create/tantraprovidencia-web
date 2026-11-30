@@ -87,11 +87,6 @@ const MASAJISTAS: Masajista[] = [
     videoUrl: '/VIDEOS/FERSHI.mp4',
   },
   {
-    id: 'daniela',
-    name: 'Daniela',
-    videoUrl: '/VIDEOS/YEDANI.mp4',
-  },
-  {
     id: 'tatiana',
     name: 'Tatiana',
     videoUrl: '/VIDEOS/LTATI.mp4',

@@ -710,6 +710,3 @@ export default function TantraProvidencia() {
     </div>
   );
 }
-```[cite: 1]
-
-¿Te gustaría hacer algún ajuste visual o de contenido adicional en este componente?

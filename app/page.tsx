@@ -6,7 +6,7 @@ import Image from 'next/image';
 interface Masajista {
   id: string;
   name: string;
-  videoUrl: string;
+  photoUrl: string;
 }
 
 const BASE_WHATSAPP_URL = 'https://wa.me/56944127664?text=';
@@ -85,17 +85,17 @@ const MASAJISTAS: Masajista[] = [
   {
     id: 'fernanda',
     name: 'Fernanda',
-    videoUrl: '/VIDEOS/FERSHI.mp4',
+    photoUrl: '/IMAGES/di.fer.jpeg',
   },
   {
     id: 'tatiana',
     name: 'Tatiana',
-    videoUrl: '/VIDEOS/LTATI.mp4',
+    photoUrl: '/IMAGES/di.tati.jpeg',
   },
   {
     id: 'nikki',
     name: 'Nikki',
-    videoUrl: '/VIDEOS/CNIKKI.mp4',
+    photoUrl: '/IMAGES/di.nikki.jpeg',
   },
 ];
 
@@ -510,7 +510,7 @@ export default function TantraProvidencia() {
         </div>
       </section>
 
-      {/* 3. GALERÍA & MASAJISTAS (CON VIDEOS SEGUROS CONTRA DESCARGA Y ZOOM) */}
+      {/* 3. GALERÍA & MASAJISTAS */}
       <section id="masajistas" className="py-16 px-4 relative z-20 border-t border-zinc-900">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12 space-y-2">
@@ -533,23 +533,14 @@ export default function TantraProvidencia() {
                 </div>
 
                 <div className="space-y-2">
-                  <div className="relative aspect-[3/4] rounded-2xl overflow-hidden border border-zinc-800 bg-black shadow-inner pointer-events-none select-none">
-                    <video
-                      src={masajista.videoUrl}
-                      autoPlay
-                      loop
-                      muted
-                      playsInline
-                      controls={false}
-                      disablePictureInPicture
-                      controlsList="nodownload nofullscreen noremoteplayback"
+                  <div className="flex justify-center rounded-2xl border border-zinc-800 bg-black shadow-inner overflow-hidden">
+                    <img
+                      src={masajista.photoUrl}
+                      alt={`Foto de ${masajista.name}`}
+                      draggable={false}
                       onContextMenu={(e) => e.preventDefault()}
-                      className="w-full h-full object-cover pointer-events-none select-none"
+                      className="block w-auto h-auto max-w-full select-none"
                     />
-                    <div
-                      className="absolute inset-0 z-10 bg-transparent pointer-events-auto"
-                      onContextMenu={(e) => e.preventDefault()}
-                    ></div>
                   </div>
                 </div>
 

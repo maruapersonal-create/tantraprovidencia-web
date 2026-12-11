@@ -209,7 +209,7 @@ export default function TantraProvidencia() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Síguenos en Instagram"
-        className="fixed bottom-6 left-6 z-50 group flex items-center gap-3 bg-zinc-900/90 border border-[#C5A059]/50 hover:border-[#D4AF37] px-4 py-3 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.8)] backdrop-blur-xl transition-all duration-300 hover:scale-105 active:scale-95"
+        className="fixed bottom-6 left-6 z-50 group flex items-center gap-3 bg-zinc-900/90 border border-[#C5A059]/50 hover:border-[#D4AF37] px-4 py-3 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.8)] backdrop-blur-xl transition-all duration-300 hover:brightness-110 active:scale-95"
       >
         <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] flex items-center justify-center text-white shadow-[0_0_12px_rgba(220,39,67,0.5)]">
           <InstagramIcon className="w-4 h-4" />
@@ -225,7 +225,7 @@ export default function TantraProvidencia() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Contactar por WhatsApp"
-        className="fixed bottom-6 right-6 z-50 group flex items-center gap-3 bg-zinc-900/90 border border-[#C5A059]/50 hover:border-[#D4AF37] px-5 py-3.5 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.8)] backdrop-blur-xl transition-all duration-300 hover:scale-105 active:scale-95"
+        className="fixed bottom-6 right-6 z-50 group flex items-center gap-3 bg-zinc-900/90 border border-[#C5A059]/50 hover:border-[#D4AF37] px-5 py-3.5 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.8)] backdrop-blur-xl transition-all duration-300 hover:brightness-110 active:scale-95"
       >
         <div className="w-8 h-8 rounded-full bg-[#25D366] flex items-center justify-center text-white shadow-[0_0_12px_rgba(37,211,102,0.5)]">
           <WhatsAppIcon className="w-4 h-4" />
@@ -259,7 +259,7 @@ export default function TantraProvidencia() {
           </div>
 
           <div className="space-y-4">
-            <h1 className="text-4xl sm:text-7xl md:text-8xl font-serif font-light text-[#F3EFE0] tracking-tight leading-[1.1] drop-shadow-2xl">
+            <h1 className="text-4xl sm:text-7xl md:text-8xl font-serif font-light text-[#F3EFE0] tracking-tight leading-[1.1] drop-shadow-xl">
               Massage <span className="font-normal italic bg-gradient-to-r from-[#D4AF37] via-[#F3EFE0] to-[#9E7D3B] bg-clip-text text-transparent">Providencia</span>
             </h1>
             <p className="text-base sm:text-xl text-zinc-300 max-w-2xl mx-auto font-light leading-relaxed px-4 drop-shadow">
@@ -272,7 +272,7 @@ export default function TantraProvidencia() {
               href={`${BASE_WHATSAPP_URL}${encodeURIComponent('Hola, me gustaría agendar una hora en Massage Providencia.')}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto min-w-[210px] bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] hover:brightness-110 text-black font-semibold px-8 py-4 rounded-2xl shadow-[0_4px_35px_rgba(197,160,89,0.4)] transition-all duration-300 hover:scale-[1.03] active:scale-95 text-center text-xs sm:text-sm uppercase tracking-widest"
+              className="w-full sm:w-auto min-w-[210px] bg-[#C5A059] hover:brightness-110 text-black font-semibold px-8 py-4 rounded-2xl shadow-[0_4px_35px_rgba(197,160,89,0.4)] transition-all duration-300 hover:scale-[1.03] active:scale-95 text-center text-xs sm:text-sm uppercase tracking-widest"
             >
               Consultar Horarios
             </a>
@@ -304,218 +304,12 @@ export default function TantraProvidencia() {
         </div>
       </section>
 
-      {/* 2. SECCIÓN DE TARIFAS */}
-      <section id="servicios" className="pt-10 pb-20 sm:py-20 px-4 relative z-20 scroll-mt-4">
-        <div className="max-w-6xl mx-auto space-y-20">
-          <div className="text-center space-y-3">
-            <span className="text-[#C5A059] text-xs font-semibold tracking-[0.35em] uppercase">
-              Carta de Servicios
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#F3EFE0] tracking-tight">
-              Planes & Experiencias
-            </h2>
-            <div className="w-20 h-[1px] bg-gradient-to-r from-transparent via-[#C5A059] to-transparent mx-auto pt-1"></div>
-          </div>
-
-          {/* MASAJE EXPRESS 30 MINUTOS */}
-          <div className="space-y-8">
-            <div className="flex items-center gap-4">
-              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
-              <div className="text-center">
-                <h3 className="text-2xl sm:text-3xl font-serif text-[#D4AF37] tracking-wide uppercase">
-                  Masaje Express 30 Minutos
-                </h3>
-                <p className="text-xs text-[#D4AF37] font-medium mt-1">
-                  (dentro de este tiempo esta contemplado ducha, servicio, pago, etc)
-                </p>
-              </div>
-              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-              {PLANES_EXPRESS.map((plan) => {
-                const whatsappMsg = `Hola, me interesa agendar el servicio ${plan.title} ($${plan.priceNeto.toLocaleString('es-CL')}).`;
-
-                return (
-                  <div
-                    key={plan.id}
-                    className={`relative rounded-3xl p-8 flex flex-col justify-between transition-all duration-500 backdrop-blur-xl ${
-                      plan.popular
-                        ? 'bg-gradient-to-b from-zinc-900/95 via-zinc-900/80 to-zinc-950 border-2 border-[#D4AF37] shadow-[0_0_35px_rgba(212,175,55,0.15)] scale-[1.02]'
-                        : 'bg-zinc-900/80 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900'
-                    }`}
-                  >
-                    {plan.tag && (
-                      <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                        <span
-                          className={`text-[10px] font-bold uppercase tracking-widest px-4 py-1 rounded-full shadow-lg whitespace-nowrap block ${
-                            plan.popular
-                              ? 'bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] text-black'
-                              : 'bg-zinc-800 text-zinc-200 border border-zinc-700'
-                          }`}
-                        >
-                          {plan.tag}
-                        </span>
-                      </div>
-                    )}
-
-                    <div>
-                      <div className="flex justify-between items-center mb-6 pt-2">
-                        <h4 className="text-2xl font-serif text-[#F3EFE0] tracking-wide">
-                          {plan.title}
-                        </h4>
-                        <span className="text-xs font-mono text-zinc-200 bg-zinc-800 border border-zinc-700 px-3 py-1 rounded-full whitespace-nowrap">
-                          ⏱️ {plan.time}
-                        </span>
-                      </div>
-
-                      <p className="text-[#F3EFE0] text-xs sm:text-sm leading-relaxed mb-8 font-normal">
-                        {plan.contenido}
-                      </p>
-                    </div>
-
-                    <div className="space-y-5 pt-6 border-t border-zinc-800">
-                      <div className="flex items-baseline justify-between">
-                        <span className="text-xs font-medium text-zinc-400 uppercase tracking-widest">
-                          Valor
-                        </span>
-                        <div className="text-right">
-                          <span className="text-2xl sm:text-3xl font-serif text-[#D4AF37] font-bold">
-                            ${plan.priceNeto.toLocaleString('es-CL')}
-                          </span>
-                          <span className="block text-[10px] text-zinc-400 uppercase tracking-wider font-mono">
-                            CLP Neto
-                          </span>
-                        </div>
-                      </div>
-
-                      <a
-                        href={`${BASE_WHATSAPP_URL}${encodeURIComponent(whatsappMsg)}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={`w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl transition-all duration-300 text-xs uppercase tracking-widest font-semibold text-center ${
-                          plan.popular
-                            ? 'bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] hover:brightness-110 text-black shadow-lg hover:scale-[1.02] active:scale-95'
-                            : 'bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700 hover:scale-[1.02] active:scale-95'
-                        }`}
-                      >
-                        <WhatsAppIcon className="w-4 h-4" />
-                        <span>Agendar 30 Min</span>
-                      </a>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* MASAJE PREMIUM 60 MINUTOS */}
-          <div className="space-y-8 pt-6">
-            <div className="flex items-center gap-4">
-              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
-              <div className="text-center">
-                <h3 className="text-2xl sm:text-3xl font-serif text-[#D4AF37] tracking-wide uppercase">
-                  Masaje Premium 60 Minutos
-                </h3>
-                <p className="text-xs text-[#D4AF37] font-medium mt-1">
-                  (dentro de este tiempo esta contemplado ducha, servicio, pago, etc)
-                </p>
-              </div>
-              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-              {PLANES_PREMIUM.map((plan) => {
-                const whatsappMsg = `Hola, me interesa agendar el servicio ${plan.title} ($${plan.priceNeto.toLocaleString('es-CL')}).`;
-
-                return (
-                  <div
-                    key={plan.id}
-                    className={`relative rounded-3xl p-8 flex flex-col justify-between transition-all duration-500 backdrop-blur-xl ${
-                      plan.popular
-                        ? 'bg-gradient-to-b from-zinc-900/95 via-zinc-900/80 to-zinc-950 border-2 border-[#D4AF37] shadow-[0_0_40px_rgba(212,175,55,0.15)] scale-[1.02]'
-                        : 'bg-zinc-900/80 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900'
-                    }`}
-                  >
-                    {plan.tag && (
-                      <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                        <span
-                          className={`text-[10px] font-bold uppercase tracking-widest px-4 py-1 rounded-full shadow-lg whitespace-nowrap block ${
-                            plan.popular
-                              ? 'bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] text-black'
-                              : 'bg-zinc-800 text-zinc-200 border border-zinc-700'
-                          }`}
-                        >
-                          {plan.tag}
-                        </span>
-                      </div>
-                    )}
-
-                    <div>
-                      <div className="flex justify-between items-center mb-6 pt-2">
-                        <h4 className="text-2xl font-serif text-[#F3EFE0] tracking-wide">
-                          {plan.title}
-                        </h4>
-                        <span className="text-xs font-mono text-zinc-200 bg-zinc-800 border border-zinc-700 px-3 py-1 rounded-full whitespace-nowrap">
-                          ⏱️ {plan.time}
-                        </span>
-                      </div>
-
-                      <p className="text-[#F3EFE0] text-xs sm:text-sm leading-relaxed mb-8 font-normal">
-                        {plan.contenido}
-                      </p>
-                    </div>
-
-                    <div className="space-y-5 pt-6 border-t border-zinc-800">
-                      <div className="flex items-baseline justify-between">
-                        <span className="text-xs font-medium text-zinc-400 uppercase tracking-widest">
-                          Valor
-                        </span>
-                        <div className="text-right">
-                          <span className="text-2xl sm:text-3xl font-serif text-[#D4AF37] font-bold">
-                            ${plan.priceNeto.toLocaleString('es-CL')}
-                          </span>
-                          <span className="block text-[10px] text-zinc-400 uppercase tracking-wider font-mono">
-                            CLP Neto
-                          </span>
-                        </div>
-                      </div>
-
-                      <a
-                        href={`${BASE_WHATSAPP_URL}${encodeURIComponent(whatsappMsg)}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={`w-full inline-flex items-center justify-center gap-2 py-4 px-4 rounded-xl transition-all duration-300 text-xs uppercase tracking-widest font-semibold text-center ${
-                          plan.popular
-                            ? 'bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] hover:brightness-110 text-black shadow-lg shadow-[#D4AF37]/20 hover:scale-[1.02] active:scale-95'
-                            : 'bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700 hover:scale-[1.02] active:scale-95'
-                        }`}
-                      >
-                        <WhatsAppIcon className="w-4 h-4" />
-                        <span>Agendar 60 Min</span>
-                      </a>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* NOTA ADICIONALES */}
-          <div className="max-w-3xl mx-auto bg-zinc-900/90 border border-[#C5A059]/50 rounded-2xl p-5 text-center shadow-lg">
-            <p className="text-xs sm:text-sm font-semibold tracking-wide text-[#D4AF37] uppercase">
-              (ADICIONALES SE PAGAN APARTE Y SE CONVERSA PERSONALMENTE CON LA MASAJISTA)
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 3. GALERÍA & MASAJISTAS */}
+      {/* GALERÍA DE MASAJISTAS */}
       <section id="masajistas" className="py-16 px-4 relative z-20 border-t border-zinc-900">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12 space-y-2">
             <span className="text-[#C5A059] text-[11px] font-medium tracking-[0.3em] uppercase">Staff Exclusivo</span>
-            <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#F3EFE0]">Galería & Masajistas</h2>
+            <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#F3EFE0]">Nuestras masajistas</h2>
             <div className="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C5A059] to-transparent mx-auto mt-3"></div>
           </div>
 
@@ -523,7 +317,7 @@ export default function TantraProvidencia() {
             {MASAJISTAS.map((masajista) => (
               <div
                 key={masajista.id}
-                className="bg-zinc-900 border border-zinc-800 rounded-3xl p-5 shadow-2xl flex flex-col justify-between space-y-4"
+                className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-xl flex flex-col justify-between space-y-4"
               >
                 <div className="flex items-center justify-between border-b border-zinc-800 pb-3">
                   <h3 className="text-xl font-serif text-[#F3EFE0] tracking-wide">{masajista.name}</h3>
@@ -548,7 +342,7 @@ export default function TantraProvidencia() {
                   href={`${BASE_WHATSAPP_URL}${encodeURIComponent(`Hola, me gustaría agendar una hora con ${masajista.name}.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] hover:brightness-110 text-black font-semibold py-3 px-3 rounded-xl shadow-md transition-all text-[11px] uppercase tracking-widest text-center flex items-center justify-center gap-2"
+                  className="w-full bg-[#C5A059] hover:brightness-110 text-black font-semibold py-3 px-3 rounded-xl shadow-md transition-all text-[11px] uppercase tracking-widest text-center flex items-center justify-center gap-2"
                 >
                   <WhatsAppIcon className="w-4 h-4" />
                   <span>Agendar</span>
@@ -559,10 +353,226 @@ export default function TantraProvidencia() {
         </div>
       </section>
 
+      {/* 3. SECCIÓN DE TARIFAS */}
+      <section id="servicios" className="pt-10 pb-20 sm:py-20 px-4 relative z-20 scroll-mt-4">
+        <div className="max-w-6xl mx-auto space-y-20">
+          <div className="text-center space-y-3">
+            <span className="text-[#C5A059] text-xs font-semibold tracking-[0.35em] uppercase">
+              Carta de Servicios
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#F3EFE0] tracking-tight">
+              Servicios y valores
+            </h2>
+            <div className="w-20 h-[1px] bg-gradient-to-r from-transparent via-[#C5A059] to-transparent mx-auto pt-1"></div>
+          </div>
+
+          <p className="max-w-3xl mx-auto rounded-2xl border border-[#C5A059]/30 bg-zinc-900/60 px-6 py-5 text-center text-sm leading-relaxed text-zinc-300">
+            Los tiempos indicados corresponden a la duración total de la atención (masaje, ducha, pago y otros momentos de la visita), no exclusivamente al masaje.
+          </p>
+
+          {/* MASAJE EXPRESS 30 MINUTOS */}
+          <div className="space-y-8">
+            <div className="flex items-center gap-4">
+              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
+              <div className="text-center">
+                <h3 className="text-2xl sm:text-3xl font-serif text-[#D4AF37] tracking-wide uppercase">
+                  Masaje Express 30 Minutos
+                </h3>
+              </div>
+              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+              {PLANES_EXPRESS.map((plan) => {
+                const whatsappMsg = `Hola, me interesa agendar el servicio ${plan.title} ($${plan.priceNeto.toLocaleString('es-CL')}).`;
+
+                return (
+                  <div
+                    key={plan.id}
+                    className={`relative rounded-2xl p-8 flex flex-col justify-between transition-all duration-500 backdrop-blur-xl ${
+                      plan.popular
+                        ? 'bg-gradient-to-b from-zinc-900/95 via-zinc-900/80 to-zinc-950 border-2 border-[#D4AF37] shadow-[0_0_35px_rgba(212,175,55,0.15)] scale-[1.02]'
+                        : 'bg-zinc-900/80 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900'
+                    }`}
+                  >
+                    {plan.tag && (
+                      <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
+                        <span
+                          className={`text-[10px] font-bold uppercase tracking-widest px-4 py-1 rounded-full shadow-lg whitespace-nowrap block ${
+                            plan.popular
+                              ? 'bg-[#C5A059] text-black'
+                              : 'bg-zinc-800 text-zinc-200 border border-zinc-700'
+                          }`}
+                        >
+                          {plan.tag}
+                        </span>
+                      </div>
+                    )}
+
+                    <div>
+                      <div className="flex justify-between items-center mb-6 pt-2">
+                        <h4 className="text-2xl font-serif text-[#F3EFE0] tracking-wide">
+                          {plan.title}
+                        </h4>
+                        <span className="text-xs font-mono text-zinc-200 bg-zinc-800 border border-zinc-700 px-3 py-1 rounded-full whitespace-nowrap">
+                          ⏱️ {plan.time}
+                        </span>
+                      </div>
+
+                      <details className="group mt-4">
+                        <summary className="cursor-pointer list-none text-xs font-medium uppercase tracking-widest text-[#C5A059] transition-colors hover:text-[#E0C98B]">
+                          <span className="group-open:hidden">Ver detalle</span>
+                          <span className="hidden group-open:inline">Ocultar detalle</span>
+                        </summary>
+                        <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+                          {plan.contenido}
+                        </p>
+                      </details>
+                    </div>
+
+                    <div className="space-y-5 pt-6 border-t border-zinc-800">
+                      <div className="flex items-baseline justify-between">
+                        <span className="text-xs font-medium text-zinc-400 uppercase tracking-widest">
+                          Valor
+                        </span>
+                        <div className="text-right">
+                          <span className="text-2xl sm:text-3xl font-serif text-[#D4AF37] font-bold">
+                            ${plan.priceNeto.toLocaleString('es-CL')}
+                          </span>
+                          <span className="block text-[10px] text-zinc-400 uppercase tracking-wider font-mono">
+                            CLP Neto
+                          </span>
+                        </div>
+                      </div>
+
+                      <a
+                        href={`${BASE_WHATSAPP_URL}${encodeURIComponent(whatsappMsg)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl transition-all duration-300 text-xs uppercase tracking-widest font-semibold text-center ${
+                          plan.popular
+                            ? 'bg-[#C5A059] hover:brightness-110 text-black shadow-lg hover:brightness-110 active:scale-95'
+                            : 'bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700 hover:brightness-110 active:scale-95'
+                        }`}
+                      >
+                        <WhatsAppIcon className="w-4 h-4" />
+                        <span>Agendar 30 Min</span>
+                      </a>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* MASAJE PREMIUM 60 MINUTOS */}
+          <div className="space-y-8 pt-6">
+            <div className="flex items-center gap-4">
+              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
+              <div className="text-center">
+                <h3 className="text-2xl sm:text-3xl font-serif text-[#D4AF37] tracking-wide uppercase">
+                  Masaje Premium 60 Minutos
+                </h3>
+              </div>
+              <div className="h-[1px] bg-gradient-to-r from-transparent via-[#C5A059]/50 to-transparent flex-1"></div>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+              {PLANES_PREMIUM.map((plan) => {
+                const whatsappMsg = `Hola, me interesa agendar el servicio ${plan.title} ($${plan.priceNeto.toLocaleString('es-CL')}).`;
+
+                return (
+                  <div
+                    key={plan.id}
+                    className={`relative rounded-2xl p-8 flex flex-col justify-between transition-all duration-500 backdrop-blur-xl ${
+                      plan.popular
+                        ? 'bg-gradient-to-b from-zinc-900/95 via-zinc-900/80 to-zinc-950 border-2 border-[#D4AF37] shadow-[0_0_40px_rgba(212,175,55,0.15)] scale-[1.02]'
+                        : 'bg-zinc-900/80 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900'
+                    }`}
+                  >
+                    {plan.tag && (
+                      <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
+                        <span
+                          className={`text-[10px] font-bold uppercase tracking-widest px-4 py-1 rounded-full shadow-lg whitespace-nowrap block ${
+                            plan.popular
+                              ? 'bg-[#C5A059] text-black'
+                              : 'bg-zinc-800 text-zinc-200 border border-zinc-700'
+                          }`}
+                        >
+                          {plan.tag}
+                        </span>
+                      </div>
+                    )}
+
+                    <div>
+                      <div className="flex justify-between items-center mb-6 pt-2">
+                        <h4 className="text-2xl font-serif text-[#F3EFE0] tracking-wide">
+                          {plan.title}
+                        </h4>
+                        <span className="text-xs font-mono text-zinc-200 bg-zinc-800 border border-zinc-700 px-3 py-1 rounded-full whitespace-nowrap">
+                          ⏱️ {plan.time}
+                        </span>
+                      </div>
+
+                      <details className="group mt-4">
+                        <summary className="cursor-pointer list-none text-xs font-medium uppercase tracking-widest text-[#C5A059] transition-colors hover:text-[#E0C98B]">
+                          <span className="group-open:hidden">Ver detalle</span>
+                          <span className="hidden group-open:inline">Ocultar detalle</span>
+                        </summary>
+                        <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+                          {plan.contenido}
+                        </p>
+                      </details>
+                    </div>
+
+                    <div className="space-y-5 pt-6 border-t border-zinc-800">
+                      <div className="flex items-baseline justify-between">
+                        <span className="text-xs font-medium text-zinc-400 uppercase tracking-widest">
+                          Valor
+                        </span>
+                        <div className="text-right">
+                          <span className="text-2xl sm:text-3xl font-serif text-[#D4AF37] font-bold">
+                            ${plan.priceNeto.toLocaleString('es-CL')}
+                          </span>
+                          <span className="block text-[10px] text-zinc-400 uppercase tracking-wider font-mono">
+                            CLP Neto
+                          </span>
+                        </div>
+                      </div>
+
+                      <a
+                        href={`${BASE_WHATSAPP_URL}${encodeURIComponent(whatsappMsg)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`w-full inline-flex items-center justify-center gap-2 py-4 px-4 rounded-xl transition-all duration-300 text-xs uppercase tracking-widest font-semibold text-center ${
+                          plan.popular
+                            ? 'bg-[#C5A059] hover:brightness-110 text-black shadow-lg shadow-[#D4AF37]/20 hover:brightness-110 active:scale-95'
+                            : 'bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700 hover:brightness-110 active:scale-95'
+                        }`}
+                      >
+                        <WhatsAppIcon className="w-4 h-4" />
+                        <span>Agendar 60 Min</span>
+                      </a>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* NOTA ADICIONALES */}
+          <div className="max-w-3xl mx-auto bg-zinc-900/90 border border-[#C5A059]/50 rounded-2xl p-5 text-center shadow-lg">
+            <p className="text-xs sm:text-sm font-semibold tracking-wide text-[#D4AF37] uppercase">
+              (ADICIONALES SE PAGAN APARTE Y SE CONVERSA PERSONALMENTE CON LA MASAJISTA)
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* 3.5 CONTENIDO PRIVADO FERNANDA - ARSMATE */}
       <section id="contenido-privado" className="py-16 px-4 relative z-20 border-t border-zinc-900">
         <div className="max-w-5xl mx-auto">
-          <div className="relative rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-zinc-900 via-[#120d10] to-zinc-950 border-2 border-[#D4AF37]/80 shadow-[0_0_50px_rgba(212,175,55,0.18)] overflow-hidden">
+          <div className="relative rounded-2xl p-8 sm:p-12 bg-gradient-to-br from-zinc-900 via-[#120d10] to-zinc-950 border-2 border-[#D4AF37]/80 shadow-[0_0_50px_rgba(212,175,55,0.18)] overflow-hidden">
             <div className="absolute -top-20 -right-20 w-72 h-72 bg-[#D4AF37]/15 rounded-full blur-3xl pointer-events-none"></div>
             <div className="absolute -bottom-24 -left-16 w-72 h-72 bg-[#8C232B]/25 rounded-full blur-3xl pointer-events-none"></div>
 
@@ -604,7 +614,7 @@ export default function TantraProvidencia() {
                   href={ARSMATE_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto min-w-[250px] inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] hover:brightness-110 text-black font-bold px-8 py-4 rounded-2xl shadow-[0_6px_35px_rgba(212,175,55,0.45)] transition-all duration-300 hover:scale-105 active:scale-95 text-xs sm:text-sm uppercase tracking-widest"
+                  className="w-full sm:w-auto min-w-[250px] inline-flex items-center justify-center gap-2.5 bg-[#C5A059] hover:brightness-110 text-black font-bold px-8 py-4 rounded-2xl shadow-[0_6px_35px_rgba(212,175,55,0.45)] transition-all duration-300 hover:brightness-110 active:scale-95 text-xs sm:text-sm uppercase tracking-widest"
                 >
                   <SparkleIcon className="w-4 h-4 text-black" />
                   <span>Ir a Arsmate • Fernanda</span>
@@ -621,7 +631,7 @@ export default function TantraProvidencia() {
       {/* 4. INFORMACIÓN DE UBICACIÓN Y POLÍTICAS */}
       <section id="informacion" className="py-16 px-4 relative z-20 border-t border-zinc-900">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-gradient-to-b from-zinc-900 to-zinc-950 border border-[#C5A059]/40 rounded-3xl p-8 sm:p-12 shadow-[0_10px_30px_rgba(0,0,0,0.5)] backdrop-blur-xl relative overflow-hidden">
+          <div className="bg-gradient-to-b from-zinc-900 to-zinc-950 border border-[#C5A059]/40 rounded-2xl p-8 sm:p-12 shadow-[0_10px_30px_rgba(0,0,0,0.5)] backdrop-blur-xl relative overflow-hidden">
             <div className="absolute top-0 right-0 w-64 h-64 bg-[#C5A059]/5 rounded-full blur-3xl pointer-events-none"></div>
 
             <div className="text-center mb-8 space-y-2">
@@ -670,7 +680,7 @@ export default function TantraProvidencia() {
                 href={`${BASE_WHATSAPP_URL}${encodeURIComponent('Hola, leí las políticas y me gustaría consultar disponibilidad para agendar.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#9E7D3B] hover:brightness-110 text-black font-semibold px-8 py-3.5 rounded-xl shadow-lg transition-all duration-300 hover:scale-105 active:scale-95 text-xs uppercase tracking-widest"
+                className="inline-flex items-center gap-2 bg-[#C5A059] hover:brightness-110 text-black font-semibold px-8 py-3.5 rounded-xl shadow-lg transition-all duration-300 hover:brightness-110 active:scale-95 text-xs uppercase tracking-widest"
               >
                 <WhatsAppIcon className="w-4 h-4" />
                 <span>Entendido, Agendar Reserva</span>
@@ -682,7 +692,7 @@ export default function TantraProvidencia() {
 
       {/* 5. BANNER INSTAGRAM */}
       <section className="py-12 px-4 relative z-20 bg-zinc-950 border-t border-zinc-900">
-        <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 bg-gradient-to-r from-zinc-900 via-zinc-900/90 to-zinc-950 p-8 rounded-3xl border border-zinc-800">
+        <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 bg-gradient-to-r from-zinc-900 via-zinc-900/90 to-zinc-950 p-8 rounded-2xl border border-zinc-800">
           <div className="space-y-2 text-center md:text-left">
             <h3 className="text-2xl font-serif text-[#F3EFE0]">Síguenos en Instagram</h3>
             <p className="text-xs sm:text-sm text-zinc-400 font-light">
@@ -693,7 +703,7 @@ export default function TantraProvidencia() {
             href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] hover:brightness-110 text-white font-medium px-6 py-3.5 rounded-xl shadow-lg transition-all duration-300 hover:scale-105 active:scale-95 text-xs uppercase tracking-widest"
+            className="inline-flex items-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] hover:brightness-110 text-white font-medium px-6 py-3.5 rounded-xl shadow-lg transition-all duration-300 hover:brightness-110 active:scale-95 text-xs uppercase tracking-widest"
           >
             <InstagramIcon className="w-4 h-4" />
             <span>Ver @massage_fernanda</span>

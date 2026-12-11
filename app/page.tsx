@@ -1,4 +1,4 @@
-Contenido exclusivo
+                Contenido exclusivo
               </div>
 
               <h2 className="mt-4 text-3xl sm:text-4xl font-serif font-light text-[#F3EFE0]">

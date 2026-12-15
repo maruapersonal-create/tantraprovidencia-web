@@ -3,12 +3,6 @@
 import React, { useEffect, useMemo } from 'react';
 import Image from 'next/image';
 
-interface Masajista {
-  id: string;
-  name: string;
-  photoUrl: string;
-}
-
 const BASE_WHATSAPP_URL = 'https://wa.me/56944127664?text=';
 const INSTAGRAM_URL = 'https://www.instagram.com/massage_fernanda';
 const ARSMATE_URL = 'https://arsmate.com/Fershiiss';
@@ -78,24 +72,6 @@ const PLANES_PREMIUM = [
     tag: 'Exclusivo VIP',
     contenido:
       'Masaje profesional en cuerpo completo+ exquisito y placentero piel a piel incluye contacto. (servicio vip)',
-  },
-];
-
-const MASAJISTAS: Masajista[] = [
-  {
-    id: 'fernanda',
-    name: 'Fernanda',
-    photoUrl: '/IMAGES/di.fer.jpeg',
-  },
-  {
-    id: 'tatiana',
-    name: 'Tatiana',
-    photoUrl: '/IMAGES/di.tati.jpeg',
-  },
-  {
-    id: 'nikki',
-    name: 'Nikki',
-    photoUrl: '/IMAGES/di.nikki.jpeg',
   },
 ];
 
@@ -287,66 +263,17 @@ export default function TantraProvidencia() {
           {/* Indicador claro para bajar hacia la carta de servicios y precios */}
           <div className="pt-4 sm:pt-6">
             <a
-              href="#masajistas"
-              aria-label="Ver staff y precio abajo"
+              href="#servicios"
+              aria-label="Ver servicios y valores abajo"
               className="inline-flex flex-col items-center gap-1.5 text-[#D4AF37] hover:text-[#F3EFE0] transition-colors group"
             >
               <span className="text-[11px] font-semibold tracking-[0.25em] uppercase">
-                Ver staff y precio abajo
+                Ver servicios y valores abajo
               </span>
               <span className="w-9 h-9 rounded-full border border-[#C5A059]/60 bg-[#070708]/80 flex items-center justify-center animate-bounce group-hover:border-[#D4AF37]">
                 <ChevronDownIcon className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
               </span>
             </a>
-          </div>
-        </div>
-      </section>
-
-      {/* GALERÍA DE MASAJISTAS */}
-      <section id="masajistas" className="pt-24 pb-16 sm:py-16 px-4 relative z-20 border-t border-zinc-900 scroll-mt-6">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12 space-y-2">
-            <span className="text-[#C5A059] text-[11px] font-medium tracking-[0.3em] uppercase">Staff</span>
-            <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#F3EFE0]">Nuestras masajistas</h2>
-            <div className="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C5A059] to-transparent mx-auto mt-3"></div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {MASAJISTAS.map((masajista) => (
-              <div
-                key={masajista.id}
-                className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-xl flex flex-col justify-between space-y-4"
-              >
-                <div className="flex items-center justify-between border-b border-zinc-800 pb-3">
-                  <h3 className="text-xl font-serif text-[#F3EFE0] tracking-wide">{masajista.name}</h3>
-                  <span className="text-[9px] font-mono tracking-widest text-[#D4AF37] uppercase bg-black px-2.5 py-1 rounded-full border border-[#C5A059]/30">
-                    Disponible
-                  </span>
-                </div>
-
-                <div className="space-y-2">
-                  <div className="flex justify-center rounded-2xl border border-zinc-800 bg-black shadow-inner overflow-hidden">
-                    <img
-                      src={masajista.photoUrl}
-                      alt={`Foto de ${masajista.name}`}
-                      draggable={false}
-                      onContextMenu={(e) => e.preventDefault()}
-                      className="block w-full max-h-[60vh] object-contain select-none"
-                    />
-                  </div>
-                </div>
-
-                <a
-                  href={`${BASE_WHATSAPP_URL}${encodeURIComponent(`Hola, me gustaría agendar una hora con ${masajista.name}.`)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full bg-[#C5A059] hover:brightness-110 text-black font-semibold py-3 px-3 rounded-xl shadow-md transition-all text-[11px] uppercase tracking-widest text-center flex items-center justify-center gap-2"
-                >
-                  <WhatsAppIcon className="w-4 h-4" aria-hidden="true" />
-                  <span>Agendar</span>
-                </a>
-              </div>
-            ))}
           </div>
         </div>
       </section>

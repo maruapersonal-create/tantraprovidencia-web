@@ -36,10 +36,7 @@ export default function FernandaMassageLinksPage() {
         />
 
         <p className="mt-6 font-serif text-2xl text-[#E8D5C5] sm:mt-10">
-          Bienestar y Relajación
-        </p>
-        <p className="mt-2 font-serif text-xs tracking-widest text-[#C5A059]">
-          EXPERIENCIA PERSONALIZADA
+          Relajación personalizada
         </p>
 
         <nav
@@ -52,6 +49,7 @@ export default function FernandaMassageLinksPage() {
           >
             SERVICIOS
           </a>
+
           <a
             href={whatsappUrl}
             target="_blank"

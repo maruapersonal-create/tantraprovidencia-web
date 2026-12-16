@@ -4,7 +4,7 @@ import React, { useEffect, useMemo } from 'react';
 import Image from 'next/image';
 
 const BASE_WHATSAPP_URL = 'https://wa.me/56944127664?text=';
-const INSTAGRAM_URL = 'https://www.instagram.com/massage_fernanda';
+const INSTAGRAM_URL = 'https://www.instagram.com/fernanda_massage';
 const ARSMATE_URL = 'https://arsmate.com/Fershiiss';
 
 // 1. MASAJE EXPRESS (30 MINUTOS)
@@ -104,7 +104,7 @@ const SparkleIcon = ({ className = 'w-5 h-5' }: { className?: string }) => (
   </svg>
 );
 
-export default function TantraProvidencia() {
+export default function FernandaMassage() {
   const currentYear = useMemo(() => new Date().getFullYear(), []);
 
   useEffect(() => {
@@ -179,22 +179,6 @@ export default function TantraProvidencia() {
 
   return (
     <div className="min-h-screen bg-[#070708] text-[#E2E2E6] font-sans selection:bg-transparent selection:text-inherit overflow-x-hidden relative select-none touch-pan-x touch-pan-y">
-      {/* Botón flotante de Instagram */}
-      <a
-        href={INSTAGRAM_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Síguenos en Instagram"
-        className="fixed bottom-6 left-6 z-50 group flex items-center gap-3 bg-zinc-900/90 border border-[#C5A059]/50 hover:border-[#D4AF37] px-4 py-3 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.8)] backdrop-blur-xl transition-all duration-300 hover:brightness-110 active:scale-95"
-      >
-        <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] flex items-center justify-center text-white shadow-[0_0_12px_rgba(220,39,67,0.5)]">
-          <InstagramIcon className="w-4 h-4" aria-hidden="true" />
-        </div>
-        <span className="hidden sm:inline text-xs sm:text-sm font-medium tracking-wide text-[#F3EFE0] group-hover:text-[#D4AF37] transition-colors">
-          @massage_fernanda
-        </span>
-      </a>
-
       {/* Botón flotante de WhatsApp */}
       <a
         href={`${BASE_WHATSAPP_URL}${encodeURIComponent('Hola, me gustaría recibir información para agendar un servicio.')}`}
@@ -211,68 +195,60 @@ export default function TantraProvidencia() {
         </span>
       </a>
 
-      {/* 1. HERO SECTION */}
-      <section className="relative min-h-[82vh] sm:min-h-[92vh] flex items-center justify-center px-4 pt-14 pb-20 sm:py-20 overflow-hidden">
-        <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#C5A059]/15 rounded-full blur-[150px] pointer-events-none z-10"></div>
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 w-[400px] h-[250px] bg-[#8C232B]/20 rounded-full blur-[120px] pointer-events-none z-10"></div>
+      {/* HERO: presentación de Fernanda Massage */}
+      <section className="relative flex min-h-[82vh] items-center justify-center overflow-hidden bg-[#070708] px-4 py-16 sm:min-h-[90vh] sm:py-20">
+        <div
+          aria-hidden="true"
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(ellipse at 50% 8%, rgba(197, 160, 89, 0.18), transparent 48%), linear-gradient(180deg, #140a06 0%, #070708 100%)',
+          }}
+        />
 
-        <div className="absolute inset-0 z-0">
-          <Image
-            src="/IMAGES/logo.jpeg"
-            alt="Massage Providencia"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-center opacity-40 filter brightness-90 contrast-110 pointer-events-none select-none scale-105 transition-transform duration-1000"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#070708]/90 via-[#070708]/75 to-[#070708]"></div>
-        </div>
-
-        <div className="relative z-20 max-w-5xl mx-auto text-center space-y-6 sm:space-y-8">
-          <div className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full border border-[#C5A059]/60 bg-[#070708]/80 text-[#D4AF37] text-[11px] sm:text-xs font-light tracking-[0.25em] uppercase backdrop-blur-md shadow-xl">
-            <span className="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse"></span>
-            Providencia • Sector Tobalaba
+        <div className="relative z-10 mx-auto w-full max-w-4xl space-y-7 text-center sm:space-y-8">
+          <div className="mx-auto flex h-40 w-64 items-center justify-center sm:h-48 sm:w-80">
+            <Image
+              src="/IMAGES/logo.jpeg"
+              alt="Logo de Fernanda Massage"
+              width={600}
+              height={400}
+              priority
+              sizes="(max-width: 640px) 256px, 320px"
+              draggable={false}
+              className="max-h-full max-w-full select-none object-contain"
+            />
           </div>
 
-          <div className="space-y-4">
-            <h1 className="text-4xl sm:text-7xl md:text-8xl font-serif font-light text-[#F3EFE0] tracking-tight leading-[1.1] drop-shadow-xl">
-              Massage <span className="font-normal italic bg-gradient-to-r from-[#D4AF37] via-[#F3EFE0] to-[#9E7D3B] bg-clip-text text-transparent">Providencia</span>
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#C5A059]/50 bg-black/40 px-5 py-2 text-[11px] font-medium uppercase tracking-[0.2em] text-[#E0C98B] backdrop-blur-sm sm:text-xs">
+            <span className="h-2 w-2 rounded-full bg-[#D4AF37]" />
+            Providencia · Sector Tobalaba
+          </div>
+
+          <div className="space-y-3">
+            <h1 className="font-serif text-4xl font-light tracking-tight text-[#F3EFE0] sm:text-6xl md:text-7xl">
+              Fernanda <span className="font-normal italic text-[#D4AF37]">Massage</span>
             </h1>
+            <p className="text-sm tracking-wide text-zinc-300 sm:text-base">
+              Bienestar, relajación y atención personalizada
+            </p>
           </div>
 
-          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto px-4">
+          <div className="mx-auto flex w-full max-w-md flex-col gap-3 px-2 pt-2 sm:flex-row sm:max-w-2xl sm:justify-center sm:gap-4">
             <a
-              href={`${BASE_WHATSAPP_URL}${encodeURIComponent('Hola, me gustaría agendar una hora en Massage Providencia.')}`}
+              href={`${BASE_WHATSAPP_URL}${encodeURIComponent('Hola Fernanda, me gustaría consultar disponibilidad para agendar.')}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto min-w-[210px] bg-[#C5A059] hover:brightness-110 text-black font-semibold px-8 py-4 rounded-2xl shadow-[0_4px_35px_rgba(197,160,89,0.4)] transition-all duration-300 hover:scale-[1.03] active:scale-95 text-center text-xs sm:text-sm uppercase tracking-widest"
+              className="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-xl bg-[#C5A059] px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-black shadow-[0_4px_28px_rgba(197,160,89,0.22)] transition hover:brightness-110 active:scale-[0.98] sm:w-auto"
             >
-              Consultar Horarios
+              <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
+              Agendar por WhatsApp
             </a>
-            <a
-              href={INSTAGRAM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto min-w-[210px] bg-zinc-900/90 hover:bg-zinc-800 border border-[#C5A059]/60 hover:border-[#D4AF37] text-[#F3EFE0] font-light px-8 py-4 rounded-2xl transition-all duration-300 text-center text-xs sm:text-sm uppercase tracking-widest backdrop-blur-md shadow-lg flex items-center justify-center gap-2"
-            >
-              <InstagramIcon className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
-              <span>Instagram</span>
-            </a>
-          </div>
-
-          {/* Indicador claro para bajar hacia la carta de servicios y precios */}
-          <div className="pt-4 sm:pt-6">
             <a
               href="#servicios"
-              aria-label="Ver servicios y valores abajo"
-              className="inline-flex flex-col items-center gap-1.5 text-[#D4AF37] hover:text-[#F3EFE0] transition-colors group"
+              className="inline-flex min-h-14 w-full items-center justify-center rounded-xl border border-[#C5A059]/50 bg-zinc-900/70 px-7 py-4 text-xs font-medium uppercase tracking-[0.16em] text-[#F3EFE0] transition hover:border-[#D4AF37] hover:bg-zinc-800 active:scale-[0.98] sm:w-auto"
             >
-              <span className="text-[11px] font-semibold tracking-[0.25em] uppercase">
-                Ver servicios y valores abajo
-              </span>
-              <span className="w-9 h-9 rounded-full border border-[#C5A059]/60 bg-[#070708]/80 flex items-center justify-center animate-bounce group-hover:border-[#D4AF37]">
-                <ChevronDownIcon className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
-              </span>
+              Ver servicios y valores
             </a>
           </div>
         </div>
@@ -625,14 +601,14 @@ export default function TantraProvidencia() {
             className="inline-flex items-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] hover:brightness-110 text-white font-medium px-6 py-3.5 rounded-xl shadow-lg transition-all duration-300 active:scale-95 text-xs uppercase tracking-widest"
           >
             <InstagramIcon className="w-4 h-4" aria-hidden="true" />
-            <span>Ver @massage_fernanda</span>
+            <span>Ver @fernanda_massage</span>
           </a>
         </div>
       </section>
 
       {/* FOOTER */}
       <footer className="py-8 px-4 border-t border-zinc-900 text-center text-xs text-zinc-400 font-light relative z-20">
-        <p>© {currentYear} Massage Providencia. Todos los derechos reservados.</p>
+        <p>© {currentYear} Fernanda Massage. Todos los derechos reservados.</p>
       </footer>
     </div>
   );

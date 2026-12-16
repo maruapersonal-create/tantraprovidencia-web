@@ -17,7 +17,7 @@ const PLANES_PREMIUM = [
     popular: false,
     tag: 'Relajación Completa',
     contenido:
-      'Masaje profesional en cuerpo completo + estimulación manual (masajista con uniforme).',
+      'Masaje profesional en cuerpo completo, finaliza con estimulación manual (masajista con uniforme).',
   },
   {
     id: 'premium-avanzado',
@@ -27,7 +27,7 @@ const PLANES_PREMIUM = [
     popular: true,
     tag: 'RECOMENDADO ⭐',
     contenido:
-      'Masaje profesional en cuerpo completo + NURU REAL, es decir, masaje sensual piel con piel, cliente y masajista al completo desnudo, finaliza con estimulación oral c/c.',
+      'Masaje profesional en cuerpo completo, nuru sensual, finaliza con estimulacion oral con preservativo (masajista al desnudo)',
   },
   {
     id: 'premium-full',
@@ -37,7 +37,7 @@ const PLANES_PREMIUM = [
     popular: false,
     tag: 'Exclusivo VIP',
     contenido:
-      'Masaje profesional en cuerpo completo+ exquisito y placentero piel a piel incluye contacto. (servicio vip)',
+      'Masaje profesional en cuerpo completo, sensual y erotico, finaliza con penetracion vaginal con preservativo (servicio vip)',
   },
 ];
 

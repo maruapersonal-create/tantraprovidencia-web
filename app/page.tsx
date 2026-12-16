@@ -218,7 +218,7 @@ export default function TantraProvidencia() {
 
         <div className="absolute inset-0 z-0">
           <Image
-            src="/IMAGES/TANTRA1.jpeg"
+            src="/IMAGES/logo.jpeg"
             alt="Massage Providencia"
             fill
             priority

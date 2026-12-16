@@ -1,3 +1,5 @@
+'use client';
+
 import Image from 'next/image';
 
 export default function FernandaMassageLinksPage() {
@@ -22,12 +24,15 @@ export default function FernandaMassageLinksPage() {
         </div>
 
         <Image
-          src="/IMAGES/di.fer.jpeg"
+          src="/IMAGES/fernanda-links.webp"
           alt="Fernanda"
           width={160}
           height={160}
           priority
-          className="mb-6 h-40 w-40 rounded-full border border-[#C5A059]/50 object-cover object-center"
+          draggable={false}
+          onContextMenu={(event) => event.preventDefault()}
+          onDragStart={(event) => event.preventDefault()}
+          className="mb-6 h-40 w-40 select-none rounded-full border border-[#C5A059]/50 object-cover object-center"
         />
 
         <h1 className="font-serif text-5xl font-normal tracking-tight text-[#F5EFE8]">

@@ -24,7 +24,7 @@ export default function FernandaMassageLinksPage() {
         </div>
 
         <Image
-          src="/IMAGES/ferbelen.jpeg"
+          src="/IMAGES/ferbelen2.jpeg"
           alt="Fernanda"
           width={160}
           height={160}
